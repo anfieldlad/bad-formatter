@@ -76,7 +76,7 @@ describe("App", () => {
     );
   });
 
-  it("clear button clears the input only and reports it", async () => {
+  it("clear button clears input, output, and status", async () => {
     const user = userEvent.setup();
     render(<App />);
 
@@ -85,10 +85,10 @@ describe("App", () => {
     await user.click(screen.getByRole("button", { name: /Clear/i }));
 
     expect(screen.getByLabelText("Input")).toHaveValue("");
-    expect(screen.getByLabelText("Output")).toHaveValue(
-      '{\n  "name": "Bad Formatter"\n}',
-    );
-    expect(screen.getByText("Input cleared.")).toBeInTheDocument();
+    expect(screen.getByLabelText("Output")).toHaveValue("");
+    expect(
+      screen.getByText(/Ready\. Paste JSON or load a sample\./i),
+    ).toBeInTheDocument();
   });
 
   it("shows the initial ready prompt", () => {
@@ -115,7 +115,7 @@ describe("App", () => {
   it("disables copy and download without output", () => {
     render(<App />);
 
-    expect(screen.getByRole("button", { name: /Copy/i })).toBeDisabled();
+    expect(screen.getByRole("button", { name: "Copy" })).toBeDisabled();
     expect(screen.getByRole("button", { name: /Download/i })).toBeDisabled();
   });
 
