@@ -125,8 +125,8 @@ export function PrivacyPolicyModal({ open, onClose }: PrivacyPolicyModalProps) {
           </p>
           <p>
             <strong>Contact: </strong>
-            <a href="http://badai.tech" target="_blank" rel="noopener noreferrer">
-              badai.tech
+            <a href="https://bad.ai.id" target="_blank" rel="noopener noreferrer">
+              bad.ai.id
             </a>
           </p>
 

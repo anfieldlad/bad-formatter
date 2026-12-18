@@ -311,7 +311,7 @@ export function App() {
       <footer className="site-footer">
         <p>
           &copy; 2025{" "}
-          <a href="http://badai.tech" target="_blank" rel="noopener noreferrer">
+          <a href="https://bad.ai.id" target="_blank" rel="noopener noreferrer">
             BAD AI
           </a>
           {" · "}
